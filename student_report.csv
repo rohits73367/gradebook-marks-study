@@ -1,0 +1,11 @@
+Student_ID,Name,Subject,Final_Score,Grade,Status
+101,Rahul,Python,87.25,A,Satisfactory
+102,Arjun,Python,40.25,F,Needs Support
+103,Priya,Python,95.05,A+,Satisfactory
+104,Karan,Python,67.5,C,Satisfactory
+105,Sneha,Python,86.75,A,Satisfactory
+101,Rahul,Maths,80.25,A,Satisfactory
+102,Arjun,Maths,48.25,F,Needs Support
+103,Priya,Maths,95.0,A+,Satisfactory
+104,Karan,Maths,73.5,B,Satisfactory
+105,Sneha,Maths,89.25,A,Satisfactory
